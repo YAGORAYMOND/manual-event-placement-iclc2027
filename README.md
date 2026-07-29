@@ -4,7 +4,7 @@ This repository contains the materials used in an exploratory study on manual ev
 
 ## Contents
 
-- `N-ary_v5.3.1.html` — version of N-ary used by participants
+- `N-ary_v5.3.2.html` — version of N-ary used by participants
 - `tutorial.md` — tutorial and task sent to participants
 - `questionnaire.md` — blank questionnaire used in the study
 
@@ -14,7 +14,7 @@ Participant responses are not included in this repository.
 
 These materials accompany:
 
-Yago Raymond, “[paper title],” ICLC 2027.
+Yago Raymond, “[paper title TBD],” ICLC 2027.
 
 [Paper link / DOI when available]
 
