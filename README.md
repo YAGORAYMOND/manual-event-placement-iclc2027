@@ -8,7 +8,7 @@ This repository contains the materials used in an exploratory study on manual ev
 - `study_materials.md` — tutorial, task, and blank questionnaire sent to participants
 
 Participant responses are not included in this repository.
-
+<!--
 ## Paper
 
 These materials accompany:
@@ -22,3 +22,4 @@ Yago Raymond, “[paper title TBD],” ICLC 2027.
 The version of these materials used in the study is archived on Zenodo:
 
 [Zenodo DOI]
+-->
