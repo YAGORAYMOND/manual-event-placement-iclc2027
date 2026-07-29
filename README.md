@@ -16,10 +16,11 @@ These materials accompany:
 Yago Raymond, “[paper title TBD],” ICLC 2027.
 
 [Paper link / DOI when available]
-
+-->
 ## Archived version
 
 The version of these materials used in the study is archived on Zenodo:
 
-[Zenodo DOI]
--->
+DOI: 10.5281/zenodo.21680932
+
+
